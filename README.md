@@ -1,1 +1,1 @@
-# Customer-segmentation-
+# Customer Segmentation Project
